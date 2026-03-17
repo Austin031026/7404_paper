@@ -1,0 +1,69 @@
+{
+  "dataset": "COMP",
+  "categories": [
+    "comp.graphics",
+    "comp.os.ms-windows.misc",
+    "comp.sys.ibm.pc.hardware",
+    "comp.sys.mac.hardware",
+    "comp.windows.x"
+  ],
+  "word_counts": [
+    5,
+    15,
+    20,
+    30
+  ],
+  "t_values": [
+    16,
+    50,
+    84,
+    100
+  ],
+  "vectorizer": {
+    "stop_words": "english",
+    "max_df": 0.9
+  },
+  "representative_words": {
+    "source": "external_dict_or_csv",
+    "shared_across_nb_em_rwords_wsim": true
+  },
+  "baselines": {
+    "original_kmeans": {
+      "n_init": 1,
+      "max_iter": 3
+    },
+    "r_words_kmeans": {
+      "max_iter_by_words": {
+        "5": 3,
+        "15": 2,
+        "20": 3,
+        "30": 1
+      }
+    },
+    "w_sim": {
+      "fallback_for_zero_rows": "uniform_random_class"
+    }
+  },
+  "nb_em": {
+    "alpha": 1.0,
+    "em_max_iter": 8,
+    "em_modes": [
+      "hard",
+      "soft"
+    ]
+  },
+  "runtime": {
+    "seed": 13,
+    "max_features": 20000,
+    "min_df": 3,
+    "em_tol": 0.0001,
+    "kmeans_runs": 10,
+    "keyword_source": "dict",
+    "keywords_dict_file": "keyword_tables.py",
+    "keywords_csv": "selected_representative_words.csv"
+  },
+  "output": {
+    "output_dir": "results_comp",
+    "plots_dir": null
+  }
+}

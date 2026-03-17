@@ -1,0 +1,2 @@
+dataset,points,mean_abs_error,max_abs_error,within_10pct_ratio,mean_signed_error
+SCI,64,0.018889677424410167,0.0732372731749074,1.0,0.0034439732567074412

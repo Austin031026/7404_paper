@@ -1,0 +1,72 @@
+{
+  "dataset": "SCI",
+  "categories": [
+    "sci.crypt",
+    "sci.electronics",
+    "sci.med",
+    "sci.space"
+  ],
+  "word_counts": [
+    5,
+    15,
+    20,
+    30
+  ],
+  "t_values": [
+    16,
+    50,
+    84,
+    100
+  ],
+  "vectorizer": {
+    "stop_words": "english",
+    "max_df": 0.9
+  },
+  "representative_words": {
+    "source": "external_dict_or_csv",
+    "shared_across_nb_em_rwords_wsim": true
+  },
+  "baselines": {
+    "original_kmeans": {
+      "n_init": 1,
+      "max_iter": 2
+    },
+    "r_words_kmeans": {
+      "n_init": 1,
+      "max_iter": {
+        "5": 2,
+        "15": 3,
+        "20": 2,
+        "30": 3
+      },
+      "representative_words_shared_with_nb_em": true
+    },
+    "w_sim": {
+      "fallback_for_zero_rows": "uniform_random_class"
+    }
+  },
+  "nb_em": {
+    "alpha": 1.0,
+    "em_hard_max_iter": 8,
+    "em_soft_max_iter": 8,
+    "fixed_iterations": 8,
+    "em_modes": [
+      "hard",
+      "soft"
+    ]
+  },
+  "runtime": {
+    "seed": 13,
+    "max_features": 20000,
+    "min_df": 3,
+    "em_tol": 0.0001,
+    "kmeans_runs": 10,
+    "keyword_source": "dict",
+    "keywords_dict_file": "keyword_tables.py",
+    "keywords_csv": "selected_representative_words.csv"
+  },
+  "output": {
+    "output_dir": "results_sci",
+    "plots_dir": null
+  }
+}

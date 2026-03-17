@@ -1,0 +1,11 @@
+{
+  "num_results": 64,
+  "datasets": [
+    "REC"
+  ],
+  "num_compared_points": 64,
+  "mean_abs_error": 0.010372196820453388,
+  "max_abs_error": 0.03341647803873915,
+  "within_10pct_ratio": 1.0,
+  "all_within_10pct": true
+}
